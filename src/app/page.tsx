@@ -16,6 +16,7 @@ import { LANDING_HOME_MENU } from '@/constants/page.constant'
 // Assets
 import labsUILogo from '@/assets/labs-ui-logo.png'
 import legionLogo from '@/assets/legion-logo.svg'
+import Icon from '@/components/Icon'
 
 export default function Home() {
   const introCN = cn(styles.page_section, styles.introduction)
@@ -86,7 +87,12 @@ export default function Home() {
             and staying up to date with modern frontend technologies. A continuous work in progress, built to learn,
             experiment, and improve.
           </Text>
-          <Button className={styles.labs_ui_link} variant={'outline'}>
+          <Button
+            className={styles.labs_ui_link} variant={'outline'}
+            rightIcon={(
+              <Icon name={'ic-chevron-right'} />
+            )}
+          >
             {`Explore Labs UI`}
           </Button>
         </div>

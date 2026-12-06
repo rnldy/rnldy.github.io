@@ -1,0 +1,22 @@
+{
+  "$schema": "https://sly-cli.fly.dev/registry/config.v2.json",
+  "config": {
+    "icons": {},
+    "components": {},
+    "utils": {}
+  },
+  "libraries": {
+    "iconify:tabler": {
+      "name": "Tabler Icons",
+      "config": {
+        "directory": "./src/assets/icons",
+        "postinstall": [
+          "npm",
+          "run",
+          "build:icons"
+        ],
+        "transformers": []
+      }
+    }
+  }
+}

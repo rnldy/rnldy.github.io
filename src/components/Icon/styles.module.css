@@ -1,0 +1,46 @@
+.labs-icon {
+  /* Color variants | default: primary | Start */
+  &.primary {
+    color: var(--labs-color-primary-500);
+  }
+
+  &.success {
+    color: var(--labs-color-success-500);
+  }
+
+  &.warning {
+    color: var(--labs-color-warning-500);
+  }
+
+  &.error {
+    color: var(--labs-color-error-500);
+  }
+  /* Color variants | End */
+
+  /* Size variants | default: md | Start */
+  &.xs {
+    height: 16px;
+    width: 16px;
+  }
+
+  &.sm {
+    height: 20px;
+    width: 20px;
+  }
+
+  &.md {
+    height: 24px;
+    width: 24px;
+  }
+
+  &.lg {
+    height: 32px;
+    width: 32px;
+  }
+
+  &.xl {
+    height: 40px;
+    width: 40px;
+  }
+  /* Size variants | End */
+}
