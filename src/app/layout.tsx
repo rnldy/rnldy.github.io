@@ -6,6 +6,7 @@ import type { Metadata } from "next";
 import type { ReactNode } from 'react'
 
 // Styles
+import './global.css'
 import '@labs-ui/react-core/styles/core-styles.css'
 import '@labs-ui/react-core/styles/labs-tokens.css'
 import '@labs-ui/react-core/styles/labs-font.css'
