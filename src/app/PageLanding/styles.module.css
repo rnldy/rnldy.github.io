@@ -1,38 +1,67 @@
 .page_landing {
+  height: 100dvh;
+  overflow-y: auto;
+  scroll-snap-type: y mandatory;
   scroll-behavior: smooth;
 
   .page_section {
+    scroll-snap-align: start;
+
     display: flex;
 
     height: 100dvh;
-    width: 100dvw;
+    width: 100%;
     padding: 64px;
 
     .section_content {
       display: flex;
       flex-wrap: wrap;
       align-items: center;
-      row-gap: 16px;
 
       height: fit-content;
-      max-width: 50%;
     }
   }
 
-  .introduction {
+  .section_intro {
+    flex-wrap: wrap;
     align-items: center;
+    justify-content: center;
 
-    background-image: url('../../assets/landing-intro-background.png');
-    background-size: cover;
-    background-position: center;
-    background-repeat: no-repeat;
+    background-color: white;
 
-    p:global(.labs-ui) {
+    .section_content {
+      justify-content: center;
+
+      .intro_name {
+        width: 100%;
+
+        font-size: 192px;
+        line-height: 192px;
+      }
+    }
+
+    .intro_hooks {
+      align-self: flex-end;
+
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      column-gap: 16px;
+
       width: 100%;
+
+      .hooks_link {
+        display: inline-flex;
+        align-items: center;
+        color: var(--labs-color-neutral-500);
+
+        animation: hooks-bouncing 1s infinite ease-in-out;
+      }
     }
   }
 
-  .project_labs_ui {
+  .section_labs {
     position: relative;
     isolation: isolate;
     overflow: hidden;
@@ -46,9 +75,11 @@
     .section_content {
       position: relative;
       z-index: 10;
-
       display: grid;
       column-gap: 32px;
+      row-gap: 16px;
+
+      max-width: 50%;
 
       .labs_ui_logo {
         grid-column: 1;
@@ -72,5 +103,17 @@
         width: fit-content;
       }
     }
+  }
+}
+
+@keyframes hooks-bouncing {
+  0% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(25%);
+  }
+  100% {
+    transform: translateY(0);
   }
 }

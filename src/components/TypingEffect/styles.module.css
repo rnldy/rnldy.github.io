@@ -1,0 +1,39 @@
+.typing_effect {
+  position: relative;
+  display: inline-block;
+
+  min-height: 100%;
+
+  .cursor {
+    display: inline-block;
+    margin-left: 2px;
+    color: #6366f1;
+    animation: cursor-blink 0.8s step-end infinite;
+  }
+
+  .screen_reader_only {
+    overflow: hidden;
+    position: absolute;
+    left: 0;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    padding: 0;
+
+    clip: rect(0, 0, 0, 0);
+    white-space: nowrap;
+    border: 0;
+  }
+}
+
+@keyframes cursor-blink {
+  50% {
+    opacity: 0;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .cursor {
+    animation: none;
+  }
+}

@@ -1,4 +1,4 @@
-.labs-icon {
+.labs_icon {
   /* Color variants | default: primary | Start */
   &.primary {
     color: var(--labs-color-primary-500);
