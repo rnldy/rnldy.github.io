@@ -1,19 +1,17 @@
+// Modules
+import { Geist } from "next/font/google";
+
+// Types
 import type { Metadata } from "next";
-import { Geist, Geist_Mono } from "next/font/google";
+import type { ReactNode } from 'react'
 
 // Styles
-import "./globals.css";
 import '@labs-ui/react-core/styles/core-styles.css'
 import '@labs-ui/react-core/styles/labs-tokens.css'
 import '@labs-ui/react-core/styles/labs-font.css'
 
 const geistSans = Geist({
   variable: "--font-geist-sans",
-  subsets: ["latin"],
-});
-
-const geistMono = Geist_Mono({
-  variable: "--font-geist-mono",
   subsets: ["latin"],
 });
 
@@ -25,11 +23,11 @@ export const metadata: Metadata = {
 export default function RootLayout({
   children,
 }: Readonly<{
-  children: React.ReactNode;
+  children: ReactNode;
 }>) {
   return (
     <html lang="en">
-      <body className={`${geistSans.variable} ${geistMono.variable}`}>
+      <body className={`${geistSans.variable} ${geistSans.variable}`}>
         {children}
       </body>
     </html>
