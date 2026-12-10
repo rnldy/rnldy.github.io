@@ -15,7 +15,7 @@ import SectionObserver from '@/components/SectionObserver'
 import DesktopHeaderMenu from './DesktopHeaderMenu'
 
 // Constants
-import { PAGE_LANDING_SECTION } from '@/app/PageLanding/PageLanding.constant'
+import { PAGE_LANDING_SECTION } from '../../../PageLanding/PageLanding.constant'
 
 const DesktopHeader: FC<HTMLAttributes<HTMLDivElement>> = (props) => {
   const {

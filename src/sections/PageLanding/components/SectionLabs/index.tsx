@@ -10,8 +10,8 @@ import styles from '../../styles.module.css'
 // Components
 import Image from 'next/image'
 import { Button, Text } from '@labs-ui/react-core'
-import Icon from '@/components/Icon'
 import ParticleReveal from '@/components/ParticleReveal/ParticleReveal'
+import Icon from '@/components/Icon'
 
 // Assets
 import labsUILogo from '@/assets/labs-ui-logo.png'

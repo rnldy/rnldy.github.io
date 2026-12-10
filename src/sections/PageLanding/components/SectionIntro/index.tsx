@@ -8,11 +8,13 @@ import type { FC, HTMLAttributes } from 'react'
 import styles from '../../styles.module.css'
 
 // Components
+import Link from 'next/link'
 import { Divider, Text } from '@labs-ui/react-core'
 import TypingEffect from '@/components/TypingEffect'
 import Icon from '@/components/Icon'
-import Link from 'next/link'
-import { PAGE_LANDING_SECTION } from '@/app/PageLanding/PageLanding.constant'
+
+// Constants
+import { PAGE_LANDING_SECTION } from '../../PageLanding.constant'
 
 const SKILLS = [
   'React Developer',

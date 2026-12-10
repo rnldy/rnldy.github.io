@@ -1,13 +1,13 @@
 // Styles
-import styles from './PageLanding/styles.module.css'
+import styles from '@/sections/PageLanding/styles.module.css'
 
 // Components
-import DesktopHeader from './PageLanding/components/DesktopHeader/DesktopHeader'
-import SectionLabs from './PageLanding/components/SectionLabs'
-import SectionIntro from './PageLanding/components/SectionIntro'
+import DesktopHeader from '@/sections/PageLanding/components/DesktopHeader/DesktopHeader'
+import SectionLabs from '@/sections/PageLanding/components/SectionLabs'
+import SectionIntro from '@/sections/PageLanding/components/SectionIntro'
 
 // Constants
-import { PAGE_LANDING_SECTION } from '@/app/PageLanding/PageLanding.constant'
+import { PAGE_LANDING_SECTION } from '@/sections/PageLanding/PageLanding.constant'
 
 export default function Home() {
   return (
